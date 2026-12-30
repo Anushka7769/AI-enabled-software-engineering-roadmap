@@ -19,7 +19,7 @@ My goal before my fourth-year internship is to build software I can explain, tes
 | 🟢 Tutor | [Guidelines](AI_TUTOR_GUIDELINES.md) · [Continue learning](#-continue-learning) · [Session log](templates/SESSION_LOG.md) |
 | 🟠 Practise | [Mini projects](#-mini-projects) · [Exercises](phases/01-python/#-practice-route) · [Assessments](#-assessments) |
 
-## 🗺️ Curriculum
+## 📘 Curriculum
 
 Allow about five hours a week across 28 flexible study weeks. Each phase includes one assessment in addition to the lessons below. [Current state](CURRENT_STATE.md) records the active lesson and verified results.
 
