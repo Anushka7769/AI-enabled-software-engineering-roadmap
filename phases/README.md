@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Syllabus](../SYLLABUS.md) · [Start the diagnostic](00-setup/P00-A01.md)
 
-Open a phase for its exercises and assessment. **Lab** links lead to expanded notes. Other entries lead to practice outlines.
+Phases 00 and 01 have full notes. Phases 02–10 link to practice outlines and checkpoints.
 
 ## 00 · [Setup](00-setup/)
 
@@ -12,18 +12,18 @@ Open a phase for its exercises and assessment. **Lab** links lead to expanded no
 
 ## 01 · [Python Foundation & Advanced Python](01-python/)
 
-- [P01-L01 · Python execution & environment](01-python/#p01-l01--python-execution--environment) · [Lab](01-python/P01-L01.md)
-- [P01-L02 · Variables & data types](01-python/#p01-l02--variables--data-types)
-- [P01-L03 · Collections](01-python/#p01-l03--collections)
-- [P01-L04 · Control flow](01-python/#p01-l04--control-flow)
-- [P01-L05 · Functions & scope](01-python/#p01-l05--functions--scope)
-- [P01-L06 · Python idioms](01-python/#p01-l06--python-idioms)
-- [P01-L07 · Files & serialization](01-python/#p01-l07--files--serialization)
-- [P01-L08 · Errors & debugging](01-python/#p01-l08--errors--debugging)
-- [P01-L09 · Object-oriented programming](01-python/#p01-l09--object-oriented-programming)
-- [P01-L10 · Modules & dependencies](01-python/#p01-l10--modules--dependencies)
-- [P01-L11 · Testing & clean code](01-python/#p01-l11--testing--clean-code)
-- [P01-A01 · Exit assessment](01-python/#-checkpoint)
+- [P01-L01 · Python execution & environment](01-python/P01-L01.md) · [Practice](https://github.com/Anushka7769/AI-enabled-software-engineering-roadmap/issues/5)
+- [P01-L02 · Variables & data types](01-python/P01-L02.md) · [Practice](https://github.com/Anushka7769/AI-enabled-software-engineering-roadmap/issues/6)
+- [P01-L03 · Collections](01-python/P01-L03.md) · [Practice](https://github.com/Anushka7769/AI-enabled-software-engineering-roadmap/issues/7)
+- [P01-L04 · Control flow](01-python/P01-L04.md) · [Practice](https://github.com/Anushka7769/AI-enabled-software-engineering-roadmap/issues/8)
+- [P01-L05 · Functions & scope](01-python/P01-L05.md) · [Practice](https://github.com/Anushka7769/AI-enabled-software-engineering-roadmap/issues/9)
+- [P01-L06 · Python idioms](01-python/P01-L06.md) · [Practice](https://github.com/Anushka7769/AI-enabled-software-engineering-roadmap/issues/10)
+- [P01-L07 · Files & serialization](01-python/P01-L07.md) · [Practice](https://github.com/Anushka7769/AI-enabled-software-engineering-roadmap/issues/11)
+- [P01-L08 · Errors & debugging](01-python/P01-L08.md) · [Practice](https://github.com/Anushka7769/AI-enabled-software-engineering-roadmap/issues/12)
+- [P01-L09 · Object-oriented programming](01-python/P01-L09.md) · [Practice](https://github.com/Anushka7769/AI-enabled-software-engineering-roadmap/issues/13)
+- [P01-L10 · Modules & dependencies](01-python/P01-L10.md) · [Practice](https://github.com/Anushka7769/AI-enabled-software-engineering-roadmap/issues/14)
+- [P01-L11 · Testing & clean code](01-python/P01-L11.md) · [Practice](https://github.com/Anushka7769/AI-enabled-software-engineering-roadmap/issues/15)
+- [P01-A01 · Exit assessment](01-python/P01-A01.md) · [Practice](https://github.com/Anushka7769/AI-enabled-software-engineering-roadmap/issues/16)
 
 ## 02 · [Data Processing & Automation](02-data-processing/)
 
