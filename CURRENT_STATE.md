@@ -1,34 +1,20 @@
-# Current Learning State
-Last updated: 2026-12-22
-Syllabus version: 1.0 (proposed)
+# 🧭 Current learning state
 
-## Goal
-Internship-ready AI-enabled software engineering knowledge; four small portfolio demonstrations.
+Updated 2026-12-30 · Syllabus v1.0 · [Dashboard](README.md) · [Board](https://github.com/users/Anushka7769/projects/3/views/1)
 
-## Verified setup
-- [x] Learning goals and initial scope agreed.
-- [x] Public GitHub repository created (README and Python .gitignore visible).
-- [x] Public GitHub Project board created; Todo, In Progress and Done visible.
-- [ ] Upload and verify these starter files in the repository.
-- [ ] Verify board issue auto-add or use manual linking.
-- [ ] Complete initial knowledge diagnostic.
+| Question | Verified record |
+| --- | --- |
+| Where am I? | Phase 00 · [P00-L01](phases/00-setup/) · Setup in progress. Independent walkthrough pending. |
+| Last completed lesson | None verified |
+| Knowledge acquired | Prior programming experience reported. No independent demonstration recorded here yet. |
+| Gaps and assessment | Unknown until the [diagnostic](phases/00-setup/P00-A01.md) |
+| Pending exercises | Find the syllabus, board and state without help. Trace a single issue. |
+| Next action | Open the setup guide. Close it and find the first Python exercise from the dashboard. |
+| Revision | After first verified recall, plan reviews at 1, 3, 7, 14 and 30 days. |
+| Evidence | No learner submission yet. Link a sanitized attempt and [session record](templates/SESSION_LOG.md) here. |
 
-## Current task
-Phase 00 — P00-L01: upload and verify starter files.
-Current status: In Progress (recommended; not yet verified on the board).
-Last completed learning lesson: None verified.
+## Setup evidence
 
-## Knowledge and evidence
-Prior programming experience has been reported, but no diagnostic has been conducted. No lesson mastery, code test or project result is verified for this program yet.
+The public repository, board and starter documents were inspected. The board has Todo, In Progress and Done. [Build progress](BUILD_PROGRESS.md) records published material separately.
 
-## Gaps and pending actions
-1. Upload starter files and verify repository contents.
-2. Create the first setup/diagnostic issue and confirm it appears on the board.
-3. Conduct a short diagnostic and adapt Phase 01 timing.
-
-## Revision queue
-None yet. Add review dates after the first verified lesson.
-
-## Links
-Repository: https://github.com/Anushka7769/AI-enabled-software-engineering-roadmap
-Board: https://github.com/users/Anushka7769/projects/3/views/1
+**Session handoff** · Update the date, active ID, observed result, hint needed, evidence link and next question. Keep the goal of four small, independently explainable projects for internship preparation.
